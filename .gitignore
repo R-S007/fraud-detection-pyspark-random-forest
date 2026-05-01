@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & models
+*.csv
+*.pkl
+*.parquet
+
+# OS
+.DS_Store
+Thumbs.db
